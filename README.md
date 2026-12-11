@@ -1,5 +1,5 @@
 # Guillaume Seg
-IMAC Engineer · Generative AI / Vision · Montreal
+IMAC Engineer · Generative AI / Vision Image · Montreal
 
 ## Stack
 Python · PyTorch ·
